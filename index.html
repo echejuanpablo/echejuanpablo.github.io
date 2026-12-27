@@ -139,7 +139,7 @@ ol.pasos{margin:16px 0 0;padding-left:24px}ol.pasos li{margin-bottom:12px}ol.pas
 <div class="lg"><span><i style="background:var(--ok)"></i>Disponible</span><span><i style="background:var(--sold)"></i>Vendido</span><span><i style="background:var(--sel)"></i>El que usted tocó</span></div></div>
 <div class="info" aria-live="polite">
 <div id="lsel"></div>
-<a id="verlote" class="btn v" style="width:100%;margin-top:14px" href="https://claude.ai/artifact/36tzqzZpF1EErxNHzk9zig#tour-lote-12" target="_blank" rel="noopener">Ver este lote en el recorrido 360°</a>
+<a id="verlote" class="btn v" style="width:100%;margin-top:14px" href="https://claude.ai/artifact/36tzqzZpF1EErxNHzk9zig#tour-lote-12">Ver este lote en el recorrido 360°</a>
 <p style="font-size:16px;color:var(--mut);margin:10px 0 0">En el recorrido, el botón “Me interesa” abre WhatsApp con el número del lote ya escrito.</p>
 </div></div>
 </div></section>
@@ -194,7 +194,7 @@ const works=[
  alt:['Piscina del hotel con el embalse al fondo, vista con dron','Cabañas del hotel entre árboles, vista con dron','Vista general del hotel y el embalse'],
  n:[['12','vistas 360°'],['4','tipos de cabaña'],['1','página web']],
  l:['Página web con video de portada, cabañas, qué hacer y cómo llegar','Recorrido 360° del hotel dentro de la página','Reserva por WhatsApp con fechas y número de personas','Hecha para verse bien en el celular'],u:'https://claude.ai/artifact/HGyB3Tk883CxcMN1aE2wpc',b:'Ver la página de Los Mikos'}];
-document.getElementById('works').innerHTML=works.map(w=>'<article class="work"><div class="pics">'+w.i.map((s,j)=>'<img src="'+s+'" alt="'+w.alt[j]+'" loading="lazy">').join('')+'</div><div class="wb"><div class="kind">'+w.k+'</div><h3>'+w.t+'</h3><p style="color:var(--mut);margin-bottom:8px">'+w.w+'</p><div class="wn">'+w.n.map(x=>'<span><b>'+x[0]+'</b>'+x[1]+'</span>').join('')+'</div><ul>'+w.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><a class="btn v" href="'+w.u+'" target="_blank" rel="noopener">'+w.b+'</a></div></article>').join('');
+document.getElementById('works').innerHTML=works.map(w=>'<article class="work"><div class="pics">'+w.i.map((s,j)=>'<img src="'+s+'" alt="'+w.alt[j]+'" loading="lazy">').join('')+'</div><div class="wb"><div class="kind">'+w.k+'</div><h3>'+w.t+'</h3><p style="color:var(--mut);margin-bottom:8px">'+w.w+'</p><div class="wn">'+w.n.map(x=>'<span><b>'+x[0]+'</b>'+x[1]+'</span>').join('')+'</div><ul>'+w.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><a class="btn v" href="'+w.u+'">'+w.b+'</a></div></article>').join('');
 const card=p=>'<div class="pc"><h3>'+p[0]+'</h3><div class="amt">'+p[1]+'</div><small>'+p[2]+'</small><ul>'+p[3].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
 document.getElementById('p1').innerHTML=[
 ['Loteo pequeño','$1.500.000','Hasta 20 lotes y menos de 5 ha',['Hasta 3 vistas 360° con dron','Plano con todos los lotes','Botón de WhatsApp y enlace para compartir']],
