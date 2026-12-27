@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EcoHotel Los Mikos · Recorrido virtual 360°</title>
+  <meta name="description" content="Recorre en 360° el EcoHotel Los Mikos en Norcasia, Caldas: cabañas, piscina de agua natural y el Embalse Amaní. Reserva por WhatsApp.">
+  <meta name="theme-color" content="#20372a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="EcoHotel Los Mikos · Recorrido virtual 360°">
+  <meta property="og:description" content="Mira las cabañas, la piscina y el Embalse Amaní como si ya estuvieras aquí.">
+  <meta property="og:image" content="https://echejuanpablo.github.io/los-mikos/img/fotos/general.jpg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.15.1/index.min.css">
+  <link rel="icon" href="img/icono.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/icono-celular.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/colores.css?v=5">
+  <link rel="stylesheet" href="css/estilos.css?v=6">
+  <script type="importmap">
+  {"imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.min.js",
+    "@photo-sphere-viewer/core": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.module.min.js",
+    "@photo-sphere-viewer/markers-plugin": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.15.1/index.module.min.js",
+    "@photo-sphere-viewer/gyroscope-plugin": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/gyroscope-plugin@5.15.1/index.module.min.js",
+    "@photo-sphere-viewer/equirectangular-tiles-adapter": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/equirectangular-tiles-adapter@5.15.1/index.module.min.js"
+  }}
+  </script>
+</head>
+<body>
+  <div id="visor"></div>
+
+  <header id="cab">
+    <a class="marca" href="index.html"><b>EcoHotel Los Mikos</b><span>‹ Volver a la página</span></a>
+    <button id="giro" type="button" hidden aria-pressed="false">Mover con el celular</button>
+  </header>
+
+  <div id="letrero" aria-live="polite"><b></b><span></span></div>
+  <div id="pista"><i></i><p>Desliza para mirar alrededor<br>y toca los círculos para acercarte</p></div>
+
+  <div id="abajo">
+    <div id="vistas" aria-label="Vistas"></div>
+    <nav id="barra">
+      <button type="button" data-abrir="cabanas"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M6 9.5V20h12V9.5M10 20v-5h4v5"/></svg>Cabañas</button>
+      <button type="button" data-abrir="atractivos"><svg viewBox="0 0 24 24"><path d="M3 19l6-11 4 7 2-3 6 7z"/><circle cx="17" cy="6" r="2"/></svg>Qué hacer</button>
+      <button type="button" data-abrir="interesa" class="principal">Me interesa</button>
+      <button type="button" data-abrir="llegar"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Llegar</button>
+      <button type="button" id="guiado"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg><span>Recorrido</span></button>
+    </nav>
+  </div>
+
+  <div id="velo" hidden></div>
+  <section id="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-titulo" hidden>
+    <div class="hoja-cab"><h2 id="hoja-titulo"></h2><button id="cerrar" type="button" aria-label="Cerrar">×</button></div>
+    <div id="hoja-cuerpo"></div>
+  </section>
+
+  <div id="intro"><b>EcoHotel Los Mikos</b><span>Preparando la vista…</span></div>
+  <script type="module" src="js/app.js?v=8" onerror="document.querySelector('#intro span').textContent='No se pudo cargar. Revisa tu conexión y vuelve a intentar.'"></script>
+</body>
+</html>

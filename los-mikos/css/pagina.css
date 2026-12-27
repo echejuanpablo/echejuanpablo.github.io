@@ -1,0 +1,115 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { margin: 0; background: var(--crema); color: var(--tinta); font: 17px/1.55 var(--texto); padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--titulo); text-wrap: balance; }
+h2 { margin: 0 0 12px; font-size: clamp(30px, 7vw, 46px); line-height: 1.08; }
+p { margin: 0 0 14px; max-width: 60ch; }
+.nota { font-size: 15px; color: var(--suave); }
+.ancho { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+section { padding: 64px 0; }
+.boton { width: auto; padding: 8px 28px; }
+
+/* cabecera */
+#cab { position: absolute; z-index: 5; top: 0; left: 0; right: 0; color: #fff; }
+#cab .ancho { display: flex; align-items: center; justify-content: space-between; padding-top: calc(14px + env(safe-area-inset-top, 0px)); }
+#cab .nombre { font: 700 26px/1.1 var(--titulo); color: #fff; text-decoration: none; padding: 8px 0; }
+#cab nav { display: none; gap: 26px; }
+#cab nav a { color: #fff; text-decoration: none; font-weight: 700; padding: 10px 0; }
+#cab nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+/* portada */
+#portada { position: relative; display: flex; align-items: flex-end; min-height: calc(100vh - 76px); min-height: calc(100svh - 76px); padding: 0; background: var(--bosque); color: #fff; overflow: hidden; }
+#portada picture, #portada img, #portada video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* vuelo de llegada: aparece sobre la foto cuando ya puede correr y se queda en el último cuadro */
+#portada video { opacity: 0; transition: opacity 1.6s; }
+#portada video.ver { opacity: 1; }
+#portada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#1a2b1f99, transparent 24%, transparent 40%, #17251bf0 88%); }
+#portada .ancho { position: relative; z-index: 1; width: 100%; padding-bottom: 30px; }
+#portada h1 { margin: 0 0 10px; font-size: clamp(40px, 10.500vw, 76px); line-height: 1; max-width: 13ch; }
+#portada p { font-size: 19px; line-height: 1.4; max-width: 34ch; margin-bottom: 20px; }
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+#portada .claro { border-color: #fff; color: #fff; background: #1a2b1f66; }
+
+/* el lugar */
+#lugar .ancho { display: grid; gap: 28px; }
+.hechos { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--cafe); }
+.hechos li { padding: 14px 0; border-bottom: 1px solid var(--linea); }
+.hechos b { display: block; font: 700 21px/1.25 var(--titulo); color: var(--cafe); }
+
+/* recorrido */
+#recorrido { background: var(--bosque); color: #eef0e2; padding-bottom: 0; }
+#recorrido .boton { margin: 4px 0 28px; }
+.panorama { position: relative; }
+.panorama > div { overflow-x: auto; scrollbar-width: none; cursor: grab; }
+.panorama > div::-webkit-scrollbar { display: none; }
+.panorama > div:active { cursor: grabbing; }
+.panorama img { display: block; height: min(62vh, 560px); width: auto; max-width: none; aspect-ratio: 4096/751; user-select: none; -webkit-user-drag: none; }
+.panorama span { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); padding: 8px 18px; border-radius: 20px; background: #17251bd9; color: #fff; font-weight: 700; font-size: 15px; white-space: nowrap; pointer-events: none; transition: opacity .4s; }
+.panorama.movido span { opacity: 0; }
+
+/* cabañas */
+#cabanas .nota { margin-top: 10px; }
+
+/* qué hacer */
+#hacer { background: var(--cafe-osc); color: #f3ebdd; }
+.planes { display: grid; gap: 14px; margin-top: 24px; }
+.planes > * { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 230px; padding: 18px; border-radius: 16px; overflow: hidden; color: #fff; text-decoration: none; }
+.planes img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.planes a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 25%, #21150dee); }
+.planes a > span { position: relative; z-index: 1; }
+.planes div { min-height: 0; background: var(--cafe); }
+.planes b { display: block; font: 700 23px/1.2 var(--titulo); }
+.planes em { font-style: normal; font-weight: 700; color: var(--acento); display: block; margin-top: 4px; }
+
+/* llegar */
+.rutas { display: grid; gap: 34px; margin: 24px 0 26px; }
+.rutas h3 { margin: 0; font-size: 25px; line-height: 1.2; color: var(--hoja); }
+.rutas .dato { font-weight: 700; color: var(--cafe); }
+.rutas ol { margin: 14px 0 0; padding-left: 24px; display: grid; gap: 10px; }
+.rutas ol:has(li:only-child) { list-style: none; padding: 0; }
+.rutas .en360 { display: inline-block; margin-top: 16px; padding: 8px 0; font-weight: 700; color: var(--hoja); }
+.rutas video { display: block; width: 100%; max-width: 420px; aspect-ratio: 4/5; margin-top: 20px; border-radius: 16px; background: var(--bosque); object-fit: cover; }
+
+/* reserva */
+#reserva { background: #dfe3cc; }
+#reserva form { max-width: 620px; margin-top: 22px; }
+#reserva .boton { width: 100%; }
+
+/* recorrido a pantalla completa; escondido se va cargando */
+#tour { position: fixed; inset: 0; z-index: 50; width: 100%; height: 100%; border: 0; background: var(--bosque); visibility: hidden; pointer-events: none; }
+#tour.ver { visibility: visible; pointer-events: auto; }
+.con-tour { overflow: hidden; }
+
+footer { background: var(--bosque); color: #e4e9d8; padding: 44px 0; }
+footer b { font: 700 28px/1 var(--titulo); }
+footer p { margin: 10px 0 18px; }
+footer a { display: inline-block; padding: 9px 22px 9px 0; color: #fff; font-weight: 700; }
+footer .tel { display: inline-block; padding: 9px 22px 9px 0; }   /* texto, no enlace: en visores incrustados "tel:" no abre nada */
+
+/* botones siempre a la mano en el teléfono */
+#fijos { position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1.2fr; gap: 10px; padding: 12px 14px calc(12px + env(safe-area-inset-bottom, 0px)); background: var(--bosque); }
+#fijos .boton { padding: 0 8px; }
+#fijos .claro { border-color: #ffffff80; color: #fff; }
+
+@media (max-width: 799px) { #portada .botones { display: none; } }
+@media (min-width: 800px) {
+  body { padding-bottom: 0; }
+  section { padding: 96px 0; }
+  #fijos { display: none; }
+  #cab nav { display: flex; }
+  #portada { min-height: 100vh; }
+  #portada .ancho { padding-bottom: 64px; }
+  #lugar .ancho { grid-template-columns: 1.1fr 1fr; gap: 70px; }
+  .planes { grid-template-columns: repeat(3, 1fr); }
+  .planes div { min-height: 150px; }
+  .rutas { grid-template-columns: 1fr 1fr; gap: 60px; }
+  .tira { scroll-snap-type: none; }
+  .cabana { flex-basis: 320px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* pantalla angosta: las flechas no caben junto al título; ahí se desliza o se arrastra */
+@media (max-width: 799px) { .carril > .flecha, .carril > .flecha[hidden] { display: none; } }

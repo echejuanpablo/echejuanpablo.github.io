@@ -1,0 +1,58 @@
+{
+ "nombre": "EcoHotel Los Mikos",
+ "whatsapp": "573203061700",
+ "instagram": "ecohotellosmikos",
+ "facebook": "EcohoteLosMikos",
+ "mapa": "https://www.google.com/maps/search/?api=1&query=5.5144637,-74.899306",
+ "nota_tarifas": "Tarifas y disponibilidad: te las confirma el hotel por WhatsApp.",
+ "cabanas": [
+  {
+   "id": "tina", "nombre": "Cabaña con tina privada", "para": "Para pareja", "lugar": "ladera",
+   "texto": "Cabaña ecológica en bahareque, con tu propia tina afuera y la montaña de frente.",
+   "incluye": ["Tina privada", "Hamaca", "Cena y desayuno", "Lancha ida y vuelta", "Piscina de agua natural"],
+   "media": [{"foto": "img/fotos/fila.webp"}, {"foto": "img/fotos/ladera.webp"}, {"foto": "img/fotos/apartada.webp"}]
+  },
+  {
+   "id": "bambu", "nombre": "Cabaña de bambú", "para": "Para pareja", "pendiente": true,
+   "texto": "Construida en guadua, sencilla y fresca, para dormir con los sonidos del bosque.",
+   "incluye": ["Hamaca", "Cena y desayuno", "Lancha ida y vuelta", "Piscina de agua natural"],
+   "media": [{"foto": "img/fotos/hotel.webp"}]
+  },
+  {
+   "id": "bohio", "nombre": "Bohío", "para": "Para pareja", "pendiente": true,
+   "texto": "La opción más sencilla para dormir cerca de la naturaleza.",
+   "incluye": ["Cena y desayuno", "Lancha ida y vuelta", "Piscina de agua natural"],
+   "media": [{"foto": "img/fotos/piscina.webp"}]
+  },
+  {
+   "id": "familiar", "nombre": "Cabaña familiar", "para": "Para 4 o 5 personas", "pendiente": true,
+   "texto": "Espacio para venir todos juntos, con baño privado y vista al Embalse.",
+   "incluye": ["Baño privado", "Hamaca", "Lancha ida y vuelta", "Piscina de agua natural"],
+   "media": [{"foto": "img/fotos/general.webp"}]
+  }
+ ],
+ "atractivos": [
+  {"nombre": "Embalse Amaní", "foto": "img/fotos/embalse.webp", "escena": "embalse", "texto": "Aguas tranquilas entre montañas. Se cruza en lancha para llegar al hotel."},
+  {"nombre": "Piscina de agua natural", "foto": "img/fotos/piscina.webp", "escena": "piscina", "texto": "Con vista al Embalse, dentro del hotel."},
+  {"nombre": "Avistamiento de aves", "foto": "img/fotos/sendero.webp", "escena": "sendero", "texto": "Bosque alrededor de todo el hotel y muchas aves para observar."},
+  {"nombre": "Río La Miel", "icono": "rio", "texto": "Planes de río para pasar el día. Pregunta por las salidas."},
+  {"nombre": "Cascadas y canyoning", "icono": "cascada", "texto": "Descenso por cascadas que caen al Embalse, con guía."},
+  {"nombre": "Kayak", "icono": "kayak", "texto": "Para remar por el Embalse a tu ritmo."}
+ ],
+ "reels": ["C9KTMISgLXE", "DgIOyYOR2EA"],
+ "llegar": [
+  {"titulo": "En lancha", "detalle": "20 minutos desde Norcasia", "escena": "embalse",
+   "video": "video/lancha.mp4", "poster": "video/lancha.jpg", "video_alt": "Lancha cruzando el Embalse Amaní",
+   "pasos": ["Llega a Norcasia y deja tu carro en un parqueadero.", "Toma un motocarro hasta el Embalse.", "Allí te recoge la lancha del hotel.", "Sube caminando unos 350 metros por el sendero ecológico."]},
+  {"titulo": "Por carretera", "detalle": "40 minutos en carro desde Norcasia, solo en 4x4", "escena": "carretera",
+   "pasos": ["Pide al hotel las indicaciones y el estado de la vía antes de salir."]}
+ ],
+ "tener_en_cuenta": "Es un lugar de descanso: no se permiten parlantes.",
+ "guion": [
+  ["general", "Bienvenido a EcoHotel Los Mikos"],
+  ["piscina", "Piscina de agua natural frente al Embalse"],
+  ["ladera", "Cabañas con tina privada"],
+  ["pradera", "Cabañitas alrededor del prado"],
+  ["embalse", "Se llega en lancha por el Embalse Amaní"]
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "inicio": "general",
+ "anchos": [
+  4096,
+  8192
+ ],
+ "cols": 4,
+ "filas": 2,
+ "escenas": [
+  {
+   "id": "general",
+   "nombre": "Vista general",
+   "texto": "Todo el hotel entre la montaña y el Embalse Amaní",
+   "inicio": {
+    "yaw": -2.62,
+    "pitch": -0.35
+   },
+   "v": "0114",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": -2.574,
+     "pitch": -0.7762,
+     "m": 77
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 2.12,
+     "pitch": -0.8222,
+     "m": 67
+    },
+    {
+     "lugar": "ladera",
+     "yaw": -2.9622,
+     "pitch": -0.4301,
+     "m": 118
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.6262,
+     "pitch": -0.4847,
+     "m": 92
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 3.1406,
+     "pitch": -0.3057,
+     "m": 158
+    },
+    {
+     "lugar": "fogata",
+     "yaw": 2.9023,
+     "pitch": -0.9296,
+     "m": 68
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -1.0676,
+     "pitch": -0.4994,
+     "m": 481
+    },
+    {
+     "lugar": "sendero",
+     "yaw": -0.2846,
+     "pitch": -0.6612,
+     "m": 131
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.4531,
+     "pitch": -0.2558,
+     "m": 143
+    }
+   ],
+   "anchos": [
+    4096
+   ]
+  },
+  {
+   "id": "piscina",
+   "nombre": "Piscina",
+   "texto": "Piscina de agua natural frente al Embalse",
+   "inicio": {
+    "yaw": -3.1,
+    "pitch": -0.6
+   },
+   "v": "0111",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": 3.0482,
+     "pitch": -0.8961,
+     "m": 26
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 1.5131,
+     "pitch": -0.2364,
+     "m": 69
+    },
+    {
+     "lugar": "ladera",
+     "yaw": 2.9948,
+     "pitch": -0.1796,
+     "m": 80
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.096,
+     "pitch": -0.1023,
+     "m": 84
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 2.8964,
+     "pitch": -0.0996,
+     "m": 128
+    },
+    {
+     "lugar": "fogata",
+     "yaw": 1.8441,
+     "pitch": -0.4592,
+     "m": 45
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -0.9718,
+     "pitch": -0.4439,
+     "m": 455
+    },
+    {
+     "lugar": "sendero",
+     "yaw": 0.0132,
+     "pitch": -0.3426,
+     "m": 135
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.1587,
+     "pitch": -0.0091,
+     "m": 143
+    }
+   ]
+  },
+  {
+   "id": "tarde",
+   "nombre": "Piscina en la tarde",
+   "texto": "La piscina y los jardines con la luz de la tarde",
+   "inicio": {
+    "yaw": 2.2,
+    "pitch": -0.6
+   },
+   "v": "0142",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": 2.3194,
+     "pitch": -1.0063,
+     "m": 26
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 1.5129,
+     "pitch": -0.2086,
+     "m": 73
+    },
+    {
+     "lugar": "ladera",
+     "yaw": 2.9322,
+     "pitch": -0.1673,
+     "m": 80
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.0644,
+     "pitch": -0.0872,
+     "m": 88
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 2.8582,
+     "pitch": -0.0918,
+     "m": 128
+    },
+    {
+     "lugar": "fogata",
+     "yaw": 1.8079,
+     "pitch": -0.3999,
+     "m": 49
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -1.3008,
+     "pitch": -0.27,
+     "m": 451
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.1382,
+     "pitch": -0.0027,
+     "m": 147
+    }
+   ]
+  },
+  {
+   "id": "pradera",
+   "nombre": "Pradera",
+   "texto": "Cabañitas triangulares alrededor del prado",
+   "inicio": {
+    "yaw": 1.64,
+    "pitch": -0.25
+   },
+   "v": "0110",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": -1.9894,
+     "pitch": -0.2042,
+     "m": 54
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 1.634,
+     "pitch": -0.3546,
+     "m": 18
+    },
+    {
+     "lugar": "ladera",
+     "yaw": -2.7107,
+     "pitch": -0.0502,
+     "m": 91
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.6938,
+     "pitch": 0.0227,
+     "m": 52
+    },
+    {
+     "lugar": "mirador",
+     "yaw": -2.9968,
+     "pitch": -0.023,
+     "m": 129
+    },
+    {
+     "lugar": "fogata",
+     "yaw": -2.5127,
+     "pitch": -0.5154,
+     "m": 22
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -1.043,
+     "pitch": -0.3913,
+     "m": 487
+    },
+    {
+     "lugar": "sendero",
+     "yaw": -0.3734,
+     "pitch": -0.2652,
+     "m": 136
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.4524,
+     "pitch": 0.0769,
+     "m": 109
+    }
+   ],
+   "anchos": [
+    4096
+   ]
+  },
+  {
+   "id": "jardines",
+   "nombre": "Jardines",
+   "texto": "Cabañas entre palmas y jardines",
+   "inicio": {
+    "yaw": 1.6,
+    "pitch": -0.35
+   },
+   "v": "0109",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": -1.0247,
+     "pitch": -0.5154,
+     "m": 46
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 0.632,
+     "pitch": -0.3927,
+     "m": 57
+    },
+    {
+     "lugar": "ladera",
+     "yaw": -2.6082,
+     "pitch": -0.3567,
+     "m": 48
+    },
+    {
+     "lugar": "altas",
+     "yaw": 1.5064,
+     "pitch": -0.2761,
+     "m": 39
+    },
+    {
+     "lugar": "mirador",
+     "yaw": -3.0979,
+     "pitch": -0.1789,
+     "m": 86
+    },
+    {
+     "lugar": "fogata",
+     "yaw": 0.1258,
+     "pitch": -0.6842,
+     "m": 36
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -0.9446,
+     "pitch": -0.4053,
+     "m": 502
+    },
+    {
+     "lugar": "sendero",
+     "yaw": -0.1955,
+     "pitch": -0.2762,
+     "m": 176
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.0182,
+     "pitch": -0.0417,
+     "m": 94
+    }
+   ],
+   "anchos": [
+    4096
+   ]
+  },
+  {
+   "id": "cabanas",
+   "nombre": "Parte alta",
+   "texto": "Las cabañas vistas desde el aire",
+   "inicio": {
+    "yaw": 2.1,
+    "pitch": -0.4
+   },
+   "v": "0144",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": -1.3766,
+     "pitch": -0.3808,
+     "m": 54
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 0.4858,
+     "pitch": -0.4343,
+     "m": 37
+    },
+    {
+     "lugar": "ladera",
+     "yaw": -2.4887,
+     "pitch": -0.2103,
+     "m": 66
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.1353,
+     "pitch": -0.3467,
+     "m": 27
+    },
+    {
+     "lugar": "mirador",
+     "yaw": -2.9368,
+     "pitch": -0.1233,
+     "m": 100
+    },
+    {
+     "lugar": "fogata",
+     "yaw": -0.6709,
+     "pitch": -0.7896,
+     "m": 28
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -1.1781,
+     "pitch": -0.2148,
+     "m": 507
+    },
+    {
+     "lugar": "sendero",
+     "yaw": -0.3114,
+     "pitch": -0.2722,
+     "m": 167
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.2347,
+     "pitch": -0.0104,
+     "m": 86
+    }
+   ]
+  },
+  {
+   "id": "ladera",
+   "nombre": "Ladera",
+   "texto": "Cabañas con la montaña detrás",
+   "inicio": {
+    "yaw": 0.94,
+    "pitch": -0.35
+   },
+   "v": "0107",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": 0.2577,
+     "pitch": -0.3774,
+     "m": 96
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 0.6925,
+     "pitch": -0.2155,
+     "m": 142
+    },
+    {
+     "lugar": "ladera",
+     "yaw": 1.0002,
+     "pitch": -0.5921,
+     "m": 50
+    },
+    {
+     "lugar": "altas",
+     "yaw": 0.9923,
+     "pitch": -0.2008,
+     "m": 114
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 1.9052,
+     "pitch": -0.4633,
+     "m": 62
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -0.7598,
+     "pitch": -0.4265,
+     "m": 506
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 1.405,
+     "pitch": -0.1084,
+     "m": 143
+    }
+   ]
+  },
+  {
+   "id": "fila",
+   "nombre": "Ladera y Embalse",
+   "texto": "Las cabañas en fila, con el Embalse Amaní al fondo",
+   "inicio": {
+    "yaw": 1.5,
+    "pitch": -0.4
+   },
+   "v": "0143",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": 0.5246,
+     "pitch": -0.3927,
+     "m": 61
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 0.912,
+     "pitch": -0.1354,
+     "m": 117
+    },
+    {
+     "lugar": "ladera",
+     "yaw": 1.6751,
+     "pitch": -0.4234,
+     "m": 40
+    },
+    {
+     "lugar": "altas",
+     "yaw": 1.4297,
+     "pitch": -0.1166,
+     "m": 101
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 2.3567,
+     "pitch": -0.1554,
+     "m": 80
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -0.994,
+     "pitch": -0.2393,
+     "m": 475
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 1.6539,
+     "pitch": -0.0069,
+     "m": 144
+    }
+   ]
+  },
+  {
+   "id": "mirador",
+   "nombre": "Mirador",
+   "texto": "El punto más apartado, rodeado de bosque",
+   "inicio": {
+    "yaw": 0.17,
+    "pitch": -0.35
+   },
+   "v": "0108",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": -0.1239,
+     "pitch": -0.216,
+     "m": 151
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 0.275,
+     "pitch": -0.1599,
+     "m": 175
+    },
+    {
+     "lugar": "ladera",
+     "yaw": -0.0971,
+     "pitch": -0.2961,
+     "m": 89
+    },
+    {
+     "lugar": "altas",
+     "yaw": 0.4063,
+     "pitch": -0.153,
+     "m": 133
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 0.2792,
+     "pitch": -0.5461,
+     "m": 48
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -0.7385,
+     "pitch": -0.3704,
+     "m": 572
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 0.8701,
+     "pitch": -0.1007,
+     "m": 130
+    }
+   ],
+   "anchos": [
+    4096
+   ]
+  },
+  {
+   "id": "embalse",
+   "nombre": "Embalse Amaní",
+   "texto": "Aguas tranquilas para llegar en lancha",
+   "inicio": {
+    "yaw": -1.0,
+    "pitch": -0.28
+   },
+   "v": "0113",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": 3.0097,
+     "pitch": -0.0679,
+     "m": 368
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 2.8227,
+     "pitch": -0.0566,
+     "m": 363
+    },
+    {
+     "lugar": "ladera",
+     "yaw": 3.0055,
+     "pitch": -0.0434,
+     "m": 430
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.8458,
+     "pitch": -0.0317,
+     "m": 407
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 2.9783,
+     "pitch": -0.0358,
+     "m": 478
+    },
+    {
+     "lugar": "fogata",
+     "yaw": 2.9071,
+     "pitch": -0.066,
+     "m": 370
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -1.9494,
+     "pitch": -0.5655,
+     "m": 373
+    },
+    {
+     "lugar": "sendero",
+     "yaw": 2.9255,
+     "pitch": -0.2164,
+     "m": 232
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.7716,
+     "pitch": -0.0124,
+     "m": 458
+    }
+   ]
+  },
+  {
+   "id": "sendero",
+   "nombre": "Sendero",
+   "texto": "Camino entre el bosque, con aves por todas partes",
+   "inicio": {
+    "yaw": -0.1,
+    "pitch": -0.5
+   },
+   "v": "0112",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": 3.1222,
+     "pitch": -0.1931,
+     "m": 153
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": 2.6585,
+     "pitch": -0.1682,
+     "m": 149
+    },
+    {
+     "lugar": "ladera",
+     "yaw": 3.0809,
+     "pitch": -0.1084,
+     "m": 213
+    },
+    {
+     "lugar": "altas",
+     "yaw": 2.7461,
+     "pitch": -0.0909,
+     "m": 191
+    },
+    {
+     "lugar": "mirador",
+     "yaw": 3.017,
+     "pitch": -0.0828,
+     "m": 260
+    },
+    {
+     "lugar": "fogata",
+     "yaw": 2.8701,
+     "pitch": -0.1893,
+     "m": 153
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -1.2891,
+     "pitch": -0.5258,
+     "m": 407
+    },
+    {
+     "lugar": "sendero",
+     "yaw": 2.7192,
+     "pitch": -1.4341,
+     "m": 55
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 2.6278,
+     "pitch": -0.0413,
+     "m": 245
+    }
+   ],
+   "anchos": [
+    4096
+   ]
+  },
+  {
+   "id": "carretera",
+   "nombre": "Llegada 4x4",
+   "texto": "La vía por la montaña, solo para 4x4",
+   "inicio": {
+    "yaw": -1.24,
+    "pitch": -0.5
+   },
+   "v": "0115",
+   "pines": [
+    {
+     "lugar": "piscina",
+     "yaw": -1.0922,
+     "pitch": -0.6228,
+     "m": 166
+    },
+    {
+     "lugar": "triangulares",
+     "yaw": -0.5645,
+     "pitch": -0.7609,
+     "m": 137
+    },
+    {
+     "lugar": "ladera",
+     "yaw": -1.5923,
+     "pitch": -0.6995,
+     "m": 142
+    },
+    {
+     "lugar": "altas",
+     "yaw": -0.8253,
+     "pitch": -0.9204,
+     "m": 106
+    },
+    {
+     "lugar": "mirador",
+     "yaw": -2.0463,
+     "pitch": -0.7394,
+     "m": 134
+    },
+    {
+     "lugar": "fogata",
+     "yaw": -0.8582,
+     "pitch": -0.7555,
+     "m": 144
+    },
+    {
+     "lugar": "embalse",
+     "yaw": -0.9736,
+     "pitch": -0.4602,
+     "m": 618
+    },
+    {
+     "lugar": "sendero",
+     "yaw": -0.5143,
+     "pitch": -0.4825,
+     "m": 268
+    },
+    {
+     "lugar": "carretera",
+     "yaw": 0.8386,
+     "pitch": -1.5635,
+     "m": 80
+    }
+   ],
+   "anchos": [
+    4096
+   ]
+  }
+ ],
+ "lugares": {
+  "piscina": {
+   "nombre": "Piscina",
+   "icono": "piscina",
+   "escena": "piscina"
+  },
+  "triangulares": {
+   "nombre": "Cabañitas triangulares",
+   "icono": "triangular",
+   "escena": "pradera"
+  },
+  "ladera": {
+   "nombre": "Cabañas de la ladera",
+   "icono": "cabana",
+   "escena": "ladera"
+  },
+  "altas": {
+   "nombre": "Cabañas de la parte alta",
+   "icono": "cabana",
+   "escena": "cabanas"
+  },
+  "mirador": {
+   "nombre": "Cabaña apartada",
+   "icono": "cabana",
+   "escena": "mirador"
+  },
+  "fogata": {
+   "nombre": "Fogata",
+   "icono": "fogata",
+   "escena": "jardines"
+  },
+  "embalse": {
+   "nombre": "Embalse Amaní",
+   "icono": "lancha",
+   "escena": "embalse"
+  },
+  "sendero": {
+   "nombre": "Sendero",
+   "icono": "sendero",
+   "escena": "sendero"
+  },
+  "carretera": {
+   "nombre": "Llegada 4x4",
+   "icono": "carro",
+   "escena": "carretera"
+  }
+ }
+}
