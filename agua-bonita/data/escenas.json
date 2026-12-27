@@ -1,0 +1,571 @@
+{
+ "inicio": "vista_general",
+ "escenas": [
+  {
+   "id": "vista_general",
+   "nombre": "Vista general",
+   "grupo": "Vistas generales",
+   "imagen": "panos/vista_general.jpg",
+   "miniatura": "panos/vista_general_thumb.jpg",
+   "lat": 5.5150635,
+   "lon": -74.9081219,
+   "cota_suelo_m": 531.7,
+   "altura_dron_m": 152.0,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_sur",
+    "zona_sur",
+    "zona_centro",
+    "etapa2",
+    "esf_08",
+    "zona_norte"
+   ],
+   "inicio": {
+    "yaw": -0.1,
+    "pitch": -0.25,
+    "zoom": 0
+   },
+   "tiles": {
+    "dir": "panos/vista_general/ba8f",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/vista_general_4k.jpg",
+   "cota_despegue_m": 504.8,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "vista_sur",
+   "nombre": "Vista al embalse",
+   "grupo": "Vistas generales",
+   "imagen": "panos/vista_sur.jpg",
+   "miniatura": "panos/vista_sur_thumb.jpg",
+   "lat": 5.5198848,
+   "lon": -74.9122342,
+   "cota_suelo_m": 788.5,
+   "altura_dron_m": 78.1,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_general",
+    "zona_occidente",
+    "zona_norte"
+   ],
+   "inicio": {
+    "yaw": 1.95,
+    "pitch": -0.3,
+    "zoom": 10
+   },
+   "tiles": {
+    "dir": "panos/vista_sur/3b68",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/vista_sur_4k.jpg",
+   "cota_despegue_m": 501.3,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "etapa2",
+   "nombre": "Etapa 2",
+   "grupo": "Etapa 2",
+   "imagen": "panos/etapa2.jpg",
+   "miniatura": "panos/etapa2_thumb.jpg",
+   "lat": 5.5173207,
+   "lon": -74.9079433,
+   "cota_suelo_m": 618.8,
+   "altura_dron_m": 57.4,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_general",
+    "zona_sur",
+    "esf_01",
+    "esf_02",
+    "esf_03",
+    "esf_04",
+    "esf_05",
+    "esf_06",
+    "esf_07"
+   ],
+   "inicio": {
+    "yaw": 0.3,
+    "pitch": -0.45,
+    "zoom": 10
+   },
+   "tiles": {
+    "dir": "panos/etapa2/1a1e",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/etapa2_4k.jpg",
+   "cota_despegue_m": 507.5,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "zona_norte",
+   "nombre": "Lotes 11 al 22",
+   "grupo": "Etapa 1",
+   "imagen": "panos/zona_norte.jpg",
+   "miniatura": "panos/zona_norte_thumb.jpg",
+   "lat": 5.5198808,
+   "lon": -74.9103922,
+   "cota_suelo_m": 706.8,
+   "altura_dron_m": 103.5,
+   "heading": 0.0,
+   "enlaces": [
+    "zona_occidente",
+    "esf_08",
+    "esf_07",
+    "vista_general"
+   ],
+   "inicio": {
+    "yaw": 1.75,
+    "pitch": -0.45,
+    "zoom": 10
+   },
+   "tiles": {
+    "dir": "panos/zona_norte/6d65",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/zona_norte_4k.jpg",
+   "cota_despegue_m": 503.6,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "zona_occidente",
+   "nombre": "Lotes 1 al 10 y 23 al 27",
+   "grupo": "Etapa 1",
+   "imagen": "panos/zona_occidente.jpg",
+   "miniatura": "panos/zona_occidente_thumb.jpg",
+   "lat": 5.5194211,
+   "lon": -74.9115268,
+   "cota_suelo_m": 755.6,
+   "altura_dron_m": 79.3,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_sur",
+    "zona_norte",
+    "esf_08",
+    "vista_general"
+   ],
+   "inicio": {
+    "yaw": 2.2,
+    "pitch": -0.4,
+    "zoom": 10
+   },
+   "tiles": {
+    "dir": "panos/zona_occidente/fef0",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/zona_occidente_4k.jpg",
+   "cota_despegue_m": 500.6,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "esf_08",
+   "nombre": "Lotes 22 al 30",
+   "grupo": "Etapa 1",
+   "imagen": "panos/esf_08.jpg",
+   "miniatura": "panos/esf_08_thumb.jpg",
+   "lat": 5.5177023,
+   "lon": -74.9103341,
+   "cota_suelo_m": 712.3,
+   "altura_dron_m": 88.7,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_general",
+    "zona_norte",
+    "zona_occidente",
+    "zona_centro",
+    "esf_07"
+   ],
+   "inicio": {
+    "yaw": -0.5,
+    "pitch": -0.35,
+    "zoom": 10
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_08_4k.jpg",
+   "cota_despegue_m": 502.1,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_08/7a03",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "zona_centro",
+   "nombre": "Lotes 31 al 36",
+   "grupo": "Etapa 1",
+   "imagen": "panos/zona_centro.jpg",
+   "miniatura": "panos/zona_centro_thumb.jpg",
+   "lat": 5.5161638,
+   "lon": -74.9105305,
+   "cota_suelo_m": 639.4,
+   "altura_dron_m": 136.8,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_general",
+    "zona_sur",
+    "esf_08"
+   ],
+   "inicio": {
+    "yaw": -0.35,
+    "pitch": -0.35,
+    "zoom": 10
+   },
+   "tiles": {
+    "dir": "panos/zona_centro/4467",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/zona_centro_4k.jpg",
+   "cota_despegue_m": 501.9,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "zona_sur",
+   "nombre": "Lotes 37 al 46",
+   "grupo": "Etapa 1",
+   "imagen": "panos/zona_sur.jpg",
+   "miniatura": "panos/zona_sur_thumb.jpg",
+   "lat": 5.5159382,
+   "lon": -74.9091387,
+   "cota_suelo_m": 615.6,
+   "altura_dron_m": 100.4,
+   "heading": 0.0,
+   "enlaces": [
+    "vista_general",
+    "zona_centro",
+    "etapa2",
+    "esf_04"
+   ],
+   "inicio": {
+    "yaw": 2.0,
+    "pitch": -0.35,
+    "zoom": 10
+   },
+   "tiles": {
+    "dir": "panos/zona_sur/2045",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   },
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/zona_sur_4k.jpg",
+   "cota_despegue_m": 510.0,
+   "correccion": {
+    "yaw_deg": 0
+   }
+  },
+  {
+   "id": "esf_01",
+   "nombre": "Lotes 50, 51, 52 y 53",
+   "grupo": "Etapa 2",
+   "imagen": "panos/esf_01.jpg",
+   "miniatura": "panos/esf_01_thumb.jpg",
+   "enlaces": [
+    "esf_02",
+    "esf_03",
+    "etapa2"
+   ],
+   "inicio": {
+    "yaw": 1.3,
+    "pitch": -0.35,
+    "zoom": 10
+   },
+   "lat": 5.5169586,
+   "lon": -74.9060458,
+   "cota_suelo_m": 542.6,
+   "altura_dron_m": 62.3,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_01_4k.jpg",
+   "cota_despegue_m": 511.7,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_01/2274",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "esf_02",
+   "nombre": "Lotes 54 y 56",
+   "grupo": "Etapa 2",
+   "imagen": "panos/esf_02.jpg",
+   "miniatura": "panos/esf_02_thumb.jpg",
+   "enlaces": [
+    "esf_01",
+    "esf_03",
+    "etapa2",
+    "esf_05"
+   ],
+   "inicio": {
+    "yaw": -0.9,
+    "pitch": -0.4,
+    "zoom": 10
+   },
+   "lat": 5.517456,
+   "lon": -74.9068472,
+   "cota_suelo_m": 563.8,
+   "altura_dron_m": 61.5,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_02_4k.jpg",
+   "cota_despegue_m": 510.7,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_02/69d4",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "esf_03",
+   "nombre": "Lote 55",
+   "grupo": "Etapa 2",
+   "imagen": "panos/esf_03.jpg",
+   "miniatura": "panos/esf_03_thumb.jpg",
+   "enlaces": [
+    "esf_01",
+    "esf_02",
+    "esf_04",
+    "etapa2"
+   ],
+   "inicio": {
+    "yaw": 1.68,
+    "pitch": -0.6,
+    "zoom": 10
+   },
+   "lat": 5.5164196,
+   "lon": -74.9070658,
+   "cota_suelo_m": 565.1,
+   "altura_dron_m": 61.4,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_03_4k.jpg",
+   "cota_despegue_m": 511.7,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_03/099e",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "esf_04",
+   "nombre": "Lotes 57 y 60",
+   "grupo": "Etapa 2",
+   "imagen": "panos/esf_04.jpg",
+   "miniatura": "panos/esf_04_thumb.jpg",
+   "enlaces": [
+    "esf_03",
+    "etapa2",
+    "esf_06",
+    "zona_sur"
+   ],
+   "inicio": {
+    "yaw": 0.6,
+    "pitch": -0.4,
+    "zoom": 10
+   },
+   "lat": 5.5166006,
+   "lon": -74.9080912,
+   "cota_suelo_m": 604.1,
+   "altura_dron_m": 52.8,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_04_4k.jpg",
+   "cota_despegue_m": 509.3,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_04/6681",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "esf_05",
+   "nombre": "Lote 63",
+   "grupo": "Etapa 2",
+   "imagen": "panos/esf_05.jpg",
+   "miniatura": "panos/esf_05_thumb.jpg",
+   "enlaces": [
+    "etapa2",
+    "esf_02",
+    "esf_06"
+   ],
+   "inicio": {
+    "yaw": -1.26,
+    "pitch": -0.6,
+    "zoom": 10
+   },
+   "lat": 5.5182973,
+   "lon": -74.9080891,
+   "cota_suelo_m": 627.9,
+   "altura_dron_m": 59.9,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_05_4k.jpg",
+   "cota_despegue_m": 508.2,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_05/f81b",
+    "anchos": [
+     4096,
+     8192
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "esf_06",
+   "nombre": "Lotes 62 y 64",
+   "grupo": "Etapa 2",
+   "imagen": "panos/esf_06.jpg",
+   "miniatura": "panos/esf_06_thumb.jpg",
+   "enlaces": [
+    "etapa2",
+    "esf_05",
+    "esf_07"
+   ],
+   "inicio": {
+    "yaw": 0.6,
+    "pitch": -0.35,
+    "zoom": 10
+   },
+   "lat": 5.5172881,
+   "lon": -74.9088456,
+   "cota_suelo_m": 643.9,
+   "altura_dron_m": 59.9,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_06_4k.jpg",
+   "cota_despegue_m": 510.0,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_06/3864",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  },
+  {
+   "id": "esf_07",
+   "nombre": "Lotes 28, 29, 48, 49, 65 y 66",
+   "grupo": "Etapa 1",
+   "imagen": "panos/esf_07.jpg",
+   "miniatura": "panos/esf_07_thumb.jpg",
+   "enlaces": [
+    "vista_general",
+    "etapa2",
+    "esf_06",
+    "esf_08",
+    "zona_norte"
+   ],
+   "inicio": {
+    "yaw": 0.7,
+    "pitch": -0.35,
+    "zoom": 10
+   },
+   "lat": 5.5180115,
+   "lon": -74.909747,
+   "cota_suelo_m": 709.4,
+   "altura_dron_m": 60.0,
+   "heading": 0.0,
+   "heading_fuente": "GPano:PoseHeadingDegrees",
+   "imagen_movil": "panos/esf_07_4k.jpg",
+   "cota_despegue_m": 510.0,
+   "correccion": {
+    "yaw_deg": 0
+   },
+   "tiles": {
+    "dir": "panos/esf_07/a237",
+    "anchos": [
+     4096
+    ],
+    "tam": 2048,
+    "ext": "webp"
+   }
+  }
+ ]
+}

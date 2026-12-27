@@ -1,0 +1,22 @@
+{
+ "pois": [
+  {
+   "id": "embalse",
+   "nombre": "Embalse Amaní",
+   "icono": "agua",
+   "lat": 5.5105,
+   "lon": -74.9035,
+   "cota_m": 444.0,
+   "descripcion": "Deportes náuticos, pesca y paseos en lancha."
+  },
+  {
+   "id": "norcasia",
+   "nombre": "Norcasia",
+   "icono": "pueblo",
+   "lat": 5.5743,
+   "lon": -74.8894,
+   "cota_m": 733.5,
+   "descripcion": "Casco urbano: comercio, salud y servicios."
+  }
+ ]
+}

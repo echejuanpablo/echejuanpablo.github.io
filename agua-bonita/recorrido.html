@@ -1,0 +1,138 @@
+<!doctype html>
+<html data-enlace="https://echejuanpablo.github.io/agua-bonita/" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Agua Bonita · Recorrido virtual 360°</title>
+  <meta name="description" content="Recorre en 360° los lotes de Agua Bonita, Norcasia, frente al embalse Amaní.">
+  <meta name="theme-color" content="#1d5a36">
+  <!-- Vista previa al compartir por WhatsApp/Facebook (al publicar, cambia img/compartir.jpg por una foto real del dron) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Agua Bonita Parcelación">
+  <meta property="og:title" content="Agua Bonita · Recorrido virtual 360° de los lotes">
+  <meta property="og:description" content="Recorre en 360° los lotes frente al embalse Amaní, Norcasia (Caldas). Mira disponibilidad y escríbenos por WhatsApp.">
+  <meta property="og:image" content="https://echejuanpablo.github.io/agua-bonita/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/logo.svg">
+  <link rel="apple-touch-icon" href="img/icono-180.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.15.1/index.min.css">
+  <link rel="stylesheet" href="css/estilos.css?v=47">
+  <!-- Librerías minificadas (3D + visor 360) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.min.js",
+      "@photo-sphere-viewer/core": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.module.min.js",
+      "@photo-sphere-viewer/markers-plugin": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.15.1/index.module.min.js",
+      "@photo-sphere-viewer/equirectangular-tiles-adapter": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/equirectangular-tiles-adapter@5.15.1/index.module.min.js"
+    }
+  }
+  </script>
+  <!-- Descarga todas las librerías en paralelo (sin esperar una a otra) -->
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.core.min.js" crossorigin>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.min.js" crossorigin>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.module.min.js" crossorigin>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.15.1/index.module.min.js" crossorigin>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/equirectangular-tiles-adapter@5.15.1/index.module.min.js" crossorigin>
+  <link rel="modulepreload" href="js/app.js?v=47"></head>
+<body>
+  <div id="visor"></div>
+
+  <!-- Panel lateral -->
+  <aside id="panel" class="abierto">
+    <div class="panel-cab">
+      <img id="logo" src="img/logo.svg" alt="Agua Bonita">
+    </div>
+    <nav id="menu"></nav>
+    <div id="submenu" hidden>
+      <button class="atras" type="button">‹ Atrás</button>
+      <h2 id="submenu-titulo"></h2>
+      <div id="submenu-contenido"></div>
+    </div>
+    <div id="leyenda"></div>
+    <p id="credito"></p>
+    <button id="pestana" type="button" aria-label="Mostrar u ocultar menú">‹</button>
+  </aside>
+  <div id="velo"></div>
+
+  <!-- Controles superiores derechos -->
+  <div id="controles">
+    <button type="button" data-accion="menu" aria-label="Menú" title="Menú">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button type="button" data-accion="musica" aria-label="Música" title="Música" hidden>
+      <svg viewBox="0 0 24 24"><path d="M5 10v4h4l5 4V6L9 10H5zM17 9a4 4 0 010 6"/></svg></button>
+    <button type="button" data-accion="marcas" aria-label="Ocultar marcas" title="Ocultar / mostrar lotes">
+      <svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <button type="button" data-accion="acercar" aria-label="Acercar" title="Acercar">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button type="button" data-accion="alejar" aria-label="Alejar" title="Alejar">
+      <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button type="button" data-accion="pantalla" aria-label="Pantalla completa" title="Pantalla completa">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+    <button type="button" data-accion="norte" id="brujula" aria-label="Brújula: mirar al norte" title="Brújula · toca para mirar al norte">
+      <svg viewBox="0 0 24 24"><path class="aguja-n" d="M12 3l3.2 9H8.8z"/><path class="aguja-s" d="M12 21l-3.2-9h6.4z"/></svg><b>N</b></button>
+  </div>
+
+  <div id="aviso-simulada" hidden>Vista previa simulada con imagen satelital · fotos reales con dron próximamente</div>
+  <a id="salir" href="index.html" aria-label="Volver a la página de inicio"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Inicio</a>
+  <button id="volver" type="button" hidden aria-label="Volver a la vista anterior">
+    <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Volver</button>
+
+  <!-- Recorrido guiado: textos en pantalla y botones de iniciar / detener -->
+  <div id="subtitulo" hidden aria-live="polite"></div>
+  <button id="parar-recorrido" type="button" aria-label="Detener recorrido guiado">
+    <svg viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/></svg>Detener</button>
+
+  <!-- Miniaturas de escenas -->
+  <div id="escenas">
+    <button id="escenas-toggle" type="button">Vistas ▾</button>
+    <div id="escenas-lista"></div>
+  </div>
+
+  <!-- WhatsApp -->
+  <a id="whatsapp" target="_blank" rel="noopener" aria-label="Contactar asesor por WhatsApp">
+    <i class="wa-circulo"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.6 3.6 0 00-1.1 2.7 6.3 6.3 0 001.3 3.3 14.4 14.4 0 005.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 002.2-1.5 2.7 2.7 0 00.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></i>
+    <span>Contactar asesor</span>
+  </a>
+  <a id="agendar" target="_blank" rel="noopener"><span>Agendar un recorrido con un asesor</span></a>
+
+  <!-- Ficha de lote -->
+  <section id="ficha" hidden aria-live="polite">
+    <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+    <div id="ficha-contenido"></div>
+  </section>
+
+  <!-- Ventana modal genérica -->
+  <div id="modal" hidden>
+    <div class="modal-caja" role="dialog" aria-modal="true">
+      <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+      <div id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <div id="intro"><img src="img/logo.svg" alt=""><p>Cargando recorrido…</p></div>
+  <noscript><p class="sin-js">Este recorrido necesita JavaScript. Actívalo en tu navegador y vuelve a cargar la página.</p></noscript>
+  <script>
+    // Con mala señal el recorrido puede no terminar de bajar: en vez de dejar "Cargando…" para siempre, se ofrece reintentar
+    window.ofrecerReintento = function (texto) {
+      var i = document.getElementById('intro');
+      if (!i || i.classList.contains('fuera') || i.classList.contains('preparando') || i.querySelector('button')) return;
+      if (texto) i.querySelector('p').textContent = texto;
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = 'Volver a intentar';
+      b.onclick = function () { location.reload(); };
+      i.appendChild(b);
+    };
+    window.falloCarga = function () { window.ofrecerReintento('No se pudo cargar el recorrido. Revisa tu conexión.'); };
+    setTimeout(function () { window.ofrecerReintento('La conexión está lenta y el recorrido no ha terminado de cargar.'); }, 25000);
+  </script>
+
+  <!-- Al cambiar app.js o estilos.css, sube el número ?v= para que los visitantes no vean la versión vieja guardada -->
+  <script type="module" src="js/app.js?v=47" onerror="falloCarga()"></script>
+</body>
+</html>

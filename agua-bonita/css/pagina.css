@@ -1,0 +1,153 @@
+/* Página de entrada (index.html). El recorrido 360 vive en recorrido.html y se abre encima, en #tour.
+   Colores y letra: los mismos del recorrido (css/estilos.css), sacados del logo. */
+:root {
+  --marca: #1d5a36; --marca-osc: #123d24; --arena: #f4f1e8; --arena-osc: #ded8c4; --acento: #2f8c74;
+  --texto: #1d2a28; --suave: #56605a; --linea: #d6d0bc; --wa: #25d366;
+  --disp: #3fae6a;
+  --radio: 6px;
+  --titulo: Georgia, "Times New Roman", serif;
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { margin: 0; background: var(--arena); color: var(--texto); font: 17px/1.55 var(--fuente); padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+button, select { font: inherit; color: inherit; }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+h1, h2 { font-family: var(--titulo); font-weight: normal; text-wrap: balance; }
+h2 { margin: 0 0 12px; font-size: clamp(28px, 6.500vw, 42px); line-height: 1.1; color: var(--marca-osc); }
+p { margin: 0 0 14px; max-width: 60ch; }
+.ancho { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+section { padding: 56px 0; }
+
+/* Lo que se toca: botón con borde o relleno. Relleno verde WhatsApp solo para la acción principal. */
+.boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 24px; border-radius: var(--radio); font-weight: 700; text-decoration: none; text-align: center; cursor: pointer; }
+.boton.claro { border: 2px solid var(--marca); color: var(--marca); background: none; }
+.boton.principal { background: var(--wa); color: #0c2b18; border: 0; }
+.enlace { display: inline-block; padding: 10px 0; font-weight: 700; color: var(--marca); }
+
+/* cabecera */
+#cab { position: absolute; z-index: 5; top: 0; left: 0; right: 0; color: #fff; }
+#cab .ancho { display: flex; align-items: center; justify-content: space-between; padding-top: calc(12px + env(safe-area-inset-top, 0px)); }
+#cab .nombre { font: 26px/1.1 var(--titulo); color: #fff; text-decoration: none; padding: 8px 0; text-shadow: 0 1px 8px #0008; }
+#cab nav { display: none; gap: 24px; }
+#cab nav a { color: #fff; text-decoration: none; font-weight: 700; padding: 10px 0; text-shadow: 0 1px 8px #0008; }
+#cab nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+/* portada: la foto del dron manda; el oscurecido de abajo es solo para que el texto se lea */
+#portada { position: relative; display: flex; align-items: flex-end; min-height: calc(100vh - 72px); min-height: calc(100svh - 72px); padding: 0; background: var(--marca-osc); color: #fff; overflow: hidden; }
+#portada picture, #portada img, #portada video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* vuelo del dron: aparece sobre la foto (su primer cuadro) cuando ya puede correr y sigue dando la vuelta */
+#portada video { opacity: 0; transition: opacity .6s; }
+#portada video.ver { opacity: 1; }
+#portada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0b241666, transparent 22%, transparent 42%, #0b2416f2 90%); }
+#portada .ancho { position: relative; z-index: 1; width: 100%; padding-bottom: 28px; }
+#portada h1 { margin: 0 0 10px; font-size: clamp(38px, 10.500vw, 72px); line-height: 1.02; max-width: 12ch; }
+#portada p { font-size: 19px; line-height: 1.4; max-width: 32ch; margin-bottom: 20px; }
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+#portada .claro { border-color: #fff; color: #fff; background: #0b241666; }
+
+/* recorrido */
+#recorrido { background: var(--marca-osc); color: #eef0e2; padding-bottom: 0; }
+#recorrido h2 { color: #fff; }
+#recorrido .boton { margin: 4px 0 28px; }
+.panorama { position: relative; }
+.panorama > div { overflow-x: auto; scrollbar-width: none; cursor: grab; }
+.panorama > div::-webkit-scrollbar { display: none; }
+.panorama > div:active { cursor: grabbing; }
+.panorama img { display: block; height: min(46vh, 440px); width: auto; max-width: none; aspect-ratio: 4096/440; user-select: none; -webkit-user-drag: none; }
+.panorama span { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 8px 16px; border-radius: var(--radio); background: #0b2416e6; color: #fff; font-weight: 700; font-size: 15px; white-space: nowrap; pointer-events: none; transition: opacity .4s; }
+.panorama.movido span { opacity: 0; }
+
+/* opciones: se eligen como botones; la elegida queda rellena */
+.opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.opciones label { position: relative; }
+.opciones input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.opciones span, .opciones button { display: flex; align-items: center; min-height: 44px; padding: 6px 16px; border: 2px solid var(--marca); border-radius: var(--radio); background: none; color: var(--marca); font-weight: 700; cursor: pointer; }
+.opciones input:checked + span, .opciones button[aria-pressed="true"] { background: var(--marca); color: #fff; }
+.opciones input:focus-visible + span { outline: 3px solid var(--acento); outline-offset: 3px; }
+
+/* lotes: una lista, no tarjetas. Cada renglón abre ese lote en el recorrido */
+#tamanos { margin: 18px 0 6px; }
+#lista-lotes { border-top: 2px solid var(--marca); margin-top: 14px; }
+#lista-lotes a { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: baseline; padding: 12px 2px; border-bottom: 1px solid var(--linea); color: inherit; text-decoration: none; }
+#lista-lotes b { font: 21px/1.2 var(--titulo); color: var(--marca-osc); }
+#lista-lotes .area { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+#lista-lotes small { font-size: 14px; color: var(--suave); }
+#lista-lotes em { font-style: normal; font-size: 14px; font-weight: 700; color: var(--marca); text-align: right; text-decoration: underline; text-underline-offset: 3px; }
+#lista-lotes a:hover { background: #ebe6d6; }
+#lista-lotes p { padding: 16px 0; margin: 0; }
+#mas-lotes { margin-top: 16px; width: 100%; }
+
+/* el lugar */
+#lugar { background: #ebe6d6; }
+#lugar .ancho, #hacer .ancho, #ubicacion .ancho { display: grid; gap: 26px; }
+#lugar img, #hacer img { display: block; width: 100%; height: auto; border-radius: var(--radio); }
+#datos { margin: 18px 0 0; border-top: 2px solid var(--marca); }
+#datos div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--linea); }
+#datos dt { color: var(--suave); }
+#datos dd { margin: 0; font-weight: 700; text-align: right; }
+
+/* qué hacer */
+#hacer { background: var(--marca-osc); color: #eef0e2; }
+#hacer h2 { color: #fff; }
+#actividades { margin: 18px 0 0; padding: 0; list-style: none; border-top: 1px solid #ffffff40; }
+#actividades li { padding: 12px 0; border-bottom: 1px solid #ffffff26; }
+#actividades b { display: block; font: 20px/1.25 var(--titulo); color: #fff; }
+
+/* fotos: se pasan con el dedo */
+.tira { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 18px -20px 0; padding: 2px 20px 10px; scrollbar-width: thin; }
+.tira figure { flex: 0 0 min(84%, 520px); margin: 0; scroll-snap-align: center; }
+.tira img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: var(--radio); background: var(--arena-osc); }
+.tira figcaption { padding-top: 6px; font-size: 15px; color: var(--suave); }
+
+/* ubicación */
+#ubicacion { background: #ebe6d6; }
+#mapa { display: block; position: relative; width: 100%; height: 320px; border: 0; border-radius: var(--radio); background: var(--arena-osc); overflow: hidden; }
+#mapa img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#mapa span { position: absolute; left: 12px; bottom: 12px; padding: 8px 12px; border-radius: var(--radio); background: var(--marca-osc); color: #fff; font-size: 15px; font-weight: 600; }
+
+/* contacto */
+#form-contacto { display: grid; gap: 18px; max-width: 620px; margin-top: 20px; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend, #campo-lote span { display: block; padding: 0; margin-bottom: 8px; font-weight: 700; }
+select { width: 100%; min-height: 48px; padding: 8px 12px; border: 2px solid var(--marca); border-radius: var(--radio); background: #fff; }
+#enviar { width: 100%; }
+
+/* recorrido a pantalla completa; escondido se va cargando */
+#tour { position: fixed; inset: 0; z-index: 50; width: 100%; height: 100%; border: 0; background: var(--marca-osc); visibility: hidden; pointer-events: none; }
+#tour.ver { visibility: visible; pointer-events: auto; }
+.con-tour { overflow: hidden; }
+
+footer { background: var(--marca-osc); color: #dfe6da; padding: 40px 0; }
+footer b { font: 28px/1 var(--titulo); color: #fff; }
+footer p { margin: 10px 0 14px; }
+footer a { display: inline-block; padding: 10px 22px 10px 0; color: #fff; font-weight: 700; }
+#firma { margin: 18px 0 0; font-size: 14px; color: #b9c6b8; }
+#firma a { padding: 10px 0; }
+
+/* en el teléfono, las dos acciones siempre a la mano */
+#fijos { position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1.2fr; gap: 10px; padding: 12px 14px calc(12px + env(safe-area-inset-bottom, 0px)); background: var(--marca-osc); }
+#fijos .boton { padding: 0 8px; }
+#fijos .claro { border-color: #ffffff80; color: #fff; }
+
+@media (max-width: 799px) { #portada .botones { display: none; } }
+@media (min-width: 800px) {
+  body { padding-bottom: 0; }
+  section { padding: 88px 0; }
+  #fijos { display: none; }
+  #cab nav { display: flex; }
+  #portada { min-height: 100vh; }
+  #portada .ancho { padding-bottom: 60px; }
+  #portada p { max-width: 40ch; }
+  #lugar .ancho { grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+  #hacer .ancho { grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: center; }
+  #ubicacion .ancho { grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: center; }
+  #lista-lotes { columns: 2; column-gap: 56px; }
+  #lista-lotes a { break-inside: avoid; }
+  #mas-lotes { width: auto; }
+  .tira { scroll-snap-type: none; }
+  .tira figure { flex-basis: 420px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .panorama span { transition: none; } }

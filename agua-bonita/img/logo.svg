@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170">
+  <!-- RECREACIÓN PROVISIONAL del logo de Agua Bonita Parcelación (Instagram @aguabonitaparcelacion).
+       Reemplazar por el archivo original (SVG o PNG) cuando lo tengas. -->
+  <path d="M38 98 L92 30 L112 52 L120 44 L158 98 Z" fill="#1d5a36"/>
+  <path d="M84 98 L140 22 L202 98 Z" fill="#3c8a4a"/>
+  <path d="M120 44 L140 22 L152 38 L138 40 L130 52 Z" fill="#ffffff" opacity=".9"/>
+  <path d="M30 104 C70 86 108 112 150 98 S196 88 212 96 L212 108 C186 104 168 116 140 118 C100 122 70 104 30 116 Z" fill="#1f6b5a"/>
+  <path d="M44 120 C80 110 108 128 144 122 S190 112 204 116 C184 122 166 132 138 132 C104 134 78 122 44 126 Z" fill="#2f8c74" opacity=".85"/>
+  <text x="120" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#1d5a36">AGUABONITA</text>
+  <text x="120" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" letter-spacing="2" fill="#1d5a36">PARCELACIÓN</text>
+</svg>

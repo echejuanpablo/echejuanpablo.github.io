@@ -1,0 +1,98 @@
+<!doctype html>
+<html data-enlace="https://echejuanpablo.github.io/agua-bonita/" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Agua Bonita · Lotes frente al embalse Amaní</title>
+  <meta name="description" content="Lotes campestres frente al embalse Amaní, en Norcasia, Caldas. Mira cada lote en 360°, su área y si está disponible, y pide precios por WhatsApp.">
+  <meta name="theme-color" content="#123d24">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Agua Bonita Parcelación">
+  <meta property="og:title" content="Agua Bonita · Lotes frente al embalse Amaní">
+  <meta property="og:description" content="Lotes campestres en Norcasia, Caldas. Recórrelos en 360° y pide precios por WhatsApp.">
+  <meta property="og:image" content="https://echejuanpablo.github.io/agua-bonita/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/logo.svg">
+  <link rel="apple-touch-icon" href="img/icono-180.png">
+  <!-- Al cambiar pagina.css o pagina.js, sube su número ?v= -->
+  <link rel="stylesheet" href="css/pagina.css?v=3">
+</head>
+<body>
+  <a id="a-trabajos" href="../#trabajos" hidden>← Volver a los trabajos de Juan Pablo Echeverry</a>
+  <style>#a-trabajos{display:block;background:#123d24;color:#fff;font:700 15px/20px system-ui,sans-serif;padding:12px 16px;text-align:center;text-decoration:none}#a-trabajos[hidden]{display:none}#a-trabajos:not([hidden])~#cab{top:44px}</style>
+  <script>try{if(top===self&&sessionStorage.getItem('propuesta'))document.getElementById('a-trabajos').hidden=false}catch(e){}</script>
+  <header id="cab"><div class="ancho">
+    <a class="nombre" href="index.html">Agua Bonita</a>
+    <nav><a href="recorrido.html">Recorrido 360°</a><a href="#lotes">Lotes</a><a href="#lugar">El lugar</a><a href="#hacer">Qué hacer</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a></nav>
+  </div></header>
+
+  <main>
+    <section id="portada">
+      <picture><source media="(max-aspect-ratio: 1/1)" srcset="img/pagina/portada_movil.webp?v=3"><img src="img/pagina/portada.webp?v=3" alt="Los lotes de Agua Bonita y el embalse Amaní vistos desde el dron" fetchpriority="high"></picture>
+      <video id="vuelo" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      <div class="ancho">
+        <h1>Lotes frente al embalse Amaní</h1>
+        <p>Parcelación en Norcasia, Caldas. <span id="resumen">Lotes desde $99 millones.</span></p>
+        <div class="botones"><a class="boton principal" href="#contacto">Pedir precios</a><a class="boton claro" href="recorrido.html">Ver los lotes en 360°</a></div>
+      </div>
+    </section>
+
+    <section id="recorrido">
+      <div class="ancho"><h2>Recorre los lotes antes de ir</h2>
+        <p>Son fotos reales tomadas con dron. Cada lote aparece con su número, su área y si está disponible o vendido.</p>
+        <a class="boton principal" href="recorrido.html">Entrar al recorrido 360°</a></div>
+      <div class="panorama"><div tabindex="0" role="region" aria-label="Foto panorámica de los lotes y el embalse, se mueve hacia los lados"><img src="img/pagina/tira.webp" alt="Panorámica de los lotes, la montaña y el embalse Amaní" loading="lazy" draggable="false" width="4096" height="440"></div><span>‹ Desliza la foto ›</span></div>
+    </section>
+
+    <section id="lotes"><div class="ancho">
+      <h2>Lotes disponibles</h2>
+      <p id="lotes-texto">Toca un lote para verlo en el recorrido.</p>
+      <div id="tamanos" class="opciones" role="group" aria-label="Tamaño del lote"></div>
+      <div id="lista-lotes"></div>
+      <button id="mas-lotes" class="boton claro" type="button" hidden></button>
+    </div></section>
+
+    <section id="lugar"><div class="ancho">
+      <div><h2 id="lugar-titulo">El lugar</h2><div id="lugar-texto"></div></div>
+      <div><img src="img/galeria/aerea_06.jpg" alt="Vía interna y lotes con vista al embalse" loading="lazy" width="1600" height="900"><dl id="datos"></dl></div>
+    </div></section>
+
+    <section id="hacer"><div class="ancho">
+      <div><h2>Qué hacer en la zona</h2><ul id="actividades"></ul></div>
+      <img src="img/galeria/embalse_lancha_01.jpg" alt="Una lancha cruza el embalse Amaní" loading="lazy" width="1600" height="900">
+    </div></section>
+
+    <section id="fotos"><div class="ancho"><h2>Fotos del proyecto</h2><div id="tira-fotos" class="tira" tabindex="0" role="region" aria-label="Fotos del proyecto, se pasan hacia los lados"></div>
+      <a id="instagram" class="enlace" target="_blank" rel="noopener" hidden>Ver videos en Instagram</a></div></section>
+
+    <section id="ubicacion"><div class="ancho">
+      <div><h2>Ubicación</h2><p id="ubicacion-texto"></p><a id="llegar" class="boton claro" target="_blank" rel="noopener">Cómo llegar con Google Maps</a></div>
+      <a id="mapa" target="_blank" rel="noopener"><img src="img/pagina/mapa.webp" alt="Los lotes de Agua Bonita vistos desde arriba, junto al embalse Amaní" loading="lazy" width="1200" height="750"><span>Abrir en Google Maps</span></a>
+    </div></section>
+
+    <section id="contacto"><div class="ancho">
+      <h2>Pide precios o agenda tu visita</h2>
+      <p>Elige qué necesitas y seguimos por WhatsApp.</p>
+      <form id="form-contacto">
+        <fieldset><legend>Qué te interesa</legend><div class="opciones">
+          <label><input type="radio" name="tema" value="precios" checked><span>Precios y formas de pago</span></label>
+          <label><input type="radio" name="tema" value="visita"><span>Visitar los lotes</span></label>
+          <label><input type="radio" name="tema" value="lote"><span>Un lote en particular</span></label>
+        </div></fieldset>
+        <label id="campo-lote" hidden><span>Cuál lote</span><select name="lote"></select></label>
+        <a id="enviar" class="boton principal" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </form>
+    </div></section>
+  </main>
+
+  <footer><div class="ancho"><b>Agua Bonita</b><p>Parcelación · Embalse Amaní · Norcasia, Caldas</p>
+    <div id="pie-enlaces"></div><p id="firma"></p></div></footer>
+
+  <div id="fijos"><a class="boton claro" href="recorrido.html">Ver en 360°</a><a class="boton principal" href="#contacto">Pedir precios</a></div>
+  <iframe id="tour" name="tour" title="Recorrido virtual 360°" allow="gyroscope; accelerometer; magnetometer; fullscreen"></iframe>
+  <script type="module" src="js/pagina.js?v=3"></script>
+</body>
+</html>

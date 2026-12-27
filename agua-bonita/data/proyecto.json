@@ -1,0 +1,243 @@
+{
+ "nombre": "Agua Bonita",
+ "subtitulo": "Parcelación · Embalse Amaní",
+ "logo": "img/logo.svg",
+ "colores": {
+  "marca": "#1d5a36",
+  "marca_osc": "#123d24",
+  "acento": "#2f8c74",
+  "arena": "#f4f1e8"
+ },
+ "menu_ocultar": [],
+ "seo": {
+  "titulo": "Agua Bonita · Recorrido virtual 360°",
+  "descripcion": "Recorre en 360° los lotes de Agua Bonita, Norcasia, frente al embalse Amaní.",
+  "sitio": "Agua Bonita Parcelación",
+  "imagen": "img/compartir.jpg",
+  "og_titulo": "Agua Bonita · Recorrido virtual 360° de los lotes",
+  "og_descripcion": "Recorre en 360° los lotes frente al embalse Amaní, Norcasia (Caldas). Mira disponibilidad y escríbenos por WhatsApp."
+ },
+ "recorrido": [
+  {
+   "tipo": "intro",
+   "texto": "Agua Bonita · Norcasia, Caldas",
+   "texto2": "A orillas del embalse Amaní",
+   "mirar_poi": "embalse"
+  },
+  {
+   "vista": "vista_sur",
+   "texto": "Lotes con vista al agua",
+   "paneo": {
+    "ms": 4000,
+    "ancho": 1.3
+   }
+  },
+  {
+   "vista": "etapa2",
+   "texto": "Etapa 2 · La Cuesta · 17 lotes nuevos",
+   "paneo": {
+    "ms": 3600,
+    "ancho": 1.1,
+    "etapa": 2
+   }
+  },
+  {
+   "vista": "zona_centro",
+   "texto": "Etapa 1 · 49 lotes con vía de acceso",
+   "paneo": {
+    "ms": 3200,
+    "ancho": 1.2,
+    "etapa": 1
+   }
+  },
+  {
+   "vista": "zona_norte",
+   "texto": "Lotes 11 al 22, al borde del bosque",
+   "paneo": {
+    "ms": 2800,
+    "ancho": 1.0,
+    "etapa": 1
+   }
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Escríbenos por WhatsApp · precios y disponibilidad",
+   "mirar_poi": "embalse"
+  }
+ ],
+ "titulo_pagina": "Agua Bonita Parcelación · Recorrido virtual 360°",
+ "whatsapp": "573145264824",
+ "mensaje_whatsapp": "Hola, vi el recorrido virtual de Agua Bonita y quiero más información sobre los lotes.",
+ "telefono": "+57 314 526 4824",
+ "email": null,
+ "web": null,
+ "instagram": "aguabonitaparcelacion",
+ "estados_url": "data/lotes.csv",
+ "musica": null,
+ "brochure": [
+  "img/brochure/brochure_1.jpg",
+  "img/brochure/brochure_2.jpg",
+  "img/brochure/brochure_3.jpg",
+  "img/brochure/brochure_4.jpg"
+ ],
+ "credito": "Agua Bonita Parcelación · Norcasia, Caldas · Imagen satelital © Esri, Maxar",
+ "hecho_por": {
+  "nombre": "Sobrelote",
+  "enlace": "https://wa.me/573102171356?text=Hola%2C%20Sobrelote.%20Vi%20el%20recorrido%20de%20Agua%20Bonita%20y%20quiero%20uno%20para%20mi%20proyecto%20de%20lotes."
+ },
+ "ubicacion": {
+  "lat": 5.5177,
+  "lon": -74.9101,
+  "texto": "Lotes junto al embalse Amaní, en Norcasia (Caldas). El proyecto ya cuenta con carretera de ingreso a los lotes de la Etapa 1 y acceso a la Etapa 2."
+ },
+ "info": {
+  "titulo": "Lotes en el embalse Amaní",
+  "parrafos": [
+   "Agua Bonita es una parcelación en el embalse Amaní, cerca de Norcasia (Caldas), frente al EcoHotel Los Mikos.",
+   "Todos los lotes tienen vista hacia el embalse. En la Etapa 1 hay 49 lotes desde 1.000 m² hasta casi 9.000 m², y la Etapa 2 (La Cuesta) suma 17 lotes más.",
+   "El proyecto cuenta con bosque propio, del que brotan las aguas que abastecerán las construcciones, y se reforesta periódicamente para conservar esas fuentes.",
+   "Las vías de acceso llegan a los lotes y bajan hasta la cota 500, para entrar al embalse.",
+   "Lotes desde $99 millones. Escríbenos por WhatsApp y te enviamos toda la información."
+  ],
+  "datos": [
+   [
+    "Lotes desde",
+    "$99 millones"
+   ],
+   [
+    "Lotes Etapa 1",
+    "49"
+   ],
+   [
+    "Lotes Etapa 2",
+    "17"
+   ],
+   [
+    "Ubicación",
+    "Embalse Amaní"
+   ]
+  ]
+ },
+ "galeria": [
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/embalse_lancha_01.jpg",
+   "titulo": "Una lancha cruza el embalse Amaní"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/embalse_lancha_02.jpg",
+   "titulo": "El embalse Amaní en la tarde"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_01.jpg",
+   "titulo": "Montañas verdes junto al embalse Amaní"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_02.jpg",
+   "titulo": "Atardecer sobre el embalse"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_03.jpg",
+   "titulo": "Laderas del predio hasta la orilla"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_04.jpg",
+   "titulo": "El embalse entre montañas"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_05.jpg",
+   "titulo": "Bosque y potreros junto al agua"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_06.jpg",
+   "titulo": "Vía interna y lotes con vista al embalse"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_07.jpg",
+   "titulo": "Vista aérea de los lotes y el embalse"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_08.jpg",
+   "titulo": "Lotes en la cima con vista al agua"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_09.jpg",
+   "titulo": "Panorámica del embalse Amaní"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_10.jpg",
+   "titulo": "El embalse Amaní desde el aire"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_11.jpg",
+   "titulo": "Lotes rodeados de bosque y agua"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/galeria/aerea_12.jpg",
+   "titulo": "Vía de acceso a los lotes"
+  },
+  {
+   "tipo": "imagen",
+   "src": "img/plano_satelite.jpg",
+   "titulo": "Loteo sobre imagen satelital"
+  }
+ ],
+ "videos": [
+  {
+   "instagram": "DfxdWqaosdH",
+   "titulo": "Agua Bonita · noviembre 2026"
+  },
+  {
+   "instagram": "DdNhjKMIEaP",
+   "titulo": "Agua Bonita · septiembre 2026"
+  },
+  {
+   "instagram": "Da27RA1xxMO",
+   "titulo": "Agua Bonita · julio 2026"
+  },
+  {
+   "instagram": "DCPg1aBvY-E",
+   "titulo": "Agua Bonita · noviembre 2024"
+  }
+ ],
+ "actividades": [
+  [
+   "Deportes náuticos:",
+   "paddle surf, kayak y canotaje en el embalse Amaní."
+  ],
+  [
+   "Pesca deportiva:",
+   "permitida en el embalse."
+  ],
+  [
+   "Recorridos en lancha:",
+   "a lo largo del embalse, visitando las cascadas que lo alimentan."
+  ],
+  [
+   "Caminatas y cabalgatas:",
+   "entre paisajes, fauna y flora de la zona."
+  ],
+  [
+   "Avistamiento de aves:",
+   "casi la mitad de las especies de aves de Caldas se encuentran en la zona, algunas endémicas."
+  ],
+  [
+   "Turismo de aventura:",
+   "canyoning y bodyrafting en el río La Miel, entre otros."
+  ]
+ ],
+ "financiacion": null
+}
